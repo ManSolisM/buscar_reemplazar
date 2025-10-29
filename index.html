@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buscador y Reemplazador de Palabras</title>   
+</head>
+<body>
+    <div class="container">
+        <h1>🔍 Buscador</h1>
+        
+        <div class="search-section">
+            <div class="input-group">
+                <label for="searchInput">Buscar palabra:</label>
+                <input 
+                    type="text" 
+                    id="searchInput" 
+                    placeholder="Palabra a buscar..."
+                >
+            </div>
+            
+            <div class="input-group">
+                <label for="replaceInput">Reemplazar con:</label>
+                <input 
+                    type="text" 
+                    id="replaceInput" 
+                    placeholder="Nueva palabra..."
+                >
+            </div>
+        </div>
+
+        <div class="button-group">
+            <button class="btn-search" id="searchBtn">🔍 Buscar</button>
+            <button class="btn-replace" id="replaceBtn" disabled>Reemplazar Todo</button>
+        </div>
+
+        <div class="result-section">
+            <div id="successMessage"></div>
+            
+            <div class="count-box">
+                <p>Ocurrencias encontradas: <span id="count">0</span></p>
+            </div>
+
+            <label for="textArea">Texto:</label>
+            <textarea 
+                id="textArea" 
+                placeholder="Ingresa el texto donde buscar..."
+            ></textarea>
+
+            <label>Vista previa con resaltado:</label>
+            <div id="highlightedText" class="highlighted-text">
+                <p style="color: #999;">Ingresa un texto y busca una palabra para ver los resultados aquí</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="dist/bundle.js"></script>
+</body>
+</html>
+
+
+
